@@ -1,6 +1,6 @@
 {
-  "name": "ibm-plugins",
-  "description": "Directory of public IBM Bob plugins",
+  "name": "ibm-bob-public-marketplace",
+  "description": "Directory of public IBM Bob plugins that can be federated into Bob Bazaar",
   "owner": {
     "name": "IBM Bob"
   },
