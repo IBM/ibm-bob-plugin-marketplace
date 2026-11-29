@@ -1,0 +1,8 @@
+id: gmail
+name: Gmail
+description: |
+  Connect Gmail to Bob to quickly find important emails and understand long conversations.
+oauth:
+  enabled: true
+  clientId: ${bob-secret:GOOGLE_CLIENT_ID}
+  clientSecret: ${bob-secret:GOOGLE_CLIENT_SECRET}

@@ -1,0 +1,9 @@
+id: google-drive
+name: Google Drive
+description: |
+  Connect Google Drive to Bob to search through your documents, read file contents, upload new files,
+  and analyze your data.
+oauth:
+  enabled: true
+  clientId: ${bob-secret:GOOGLE_CLIENT_ID}
+  clientSecret: ${bob-secret:GOOGLE_CLIENT_SECRET}

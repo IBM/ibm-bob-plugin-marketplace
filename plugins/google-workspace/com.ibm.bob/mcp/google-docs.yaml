@@ -1,0 +1,8 @@
+id: google-docs
+name: Google Docs
+description: |
+  Connect Google Docs to Bob to read and edit your documents.
+oauth:
+  enabled: true
+  clientId: ${bob-secret:GOOGLE_CLIENT_ID}
+  clientSecret: ${bob-secret:GOOGLE_CLIENT_SECRET}

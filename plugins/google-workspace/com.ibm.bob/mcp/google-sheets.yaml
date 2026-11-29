@@ -1,0 +1,8 @@
+id: google-sheets
+name: Google Sheets
+description: |
+  Connect Google Sheets to Bob to read, analyze, and update your spreadsheets.
+oauth:
+  enabled: true
+  clientId: ${bob-secret:GOOGLE_CLIENT_ID}
+  clientSecret: ${bob-secret:GOOGLE_CLIENT_SECRET}

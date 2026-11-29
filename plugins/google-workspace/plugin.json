@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-workspace",
+  "version": "0.0.1",
+  "description": "A collection of MCP servers for Google Workspace tools such as Gmail, Docs, Drive, Calendar and Sheets.",
+  "author": {
+    "name": "Google"
+  },
+  "homepage": "https://developers.google.com/workspace",
+  "keywords": [
+    "Gmail",
+    "Docs",
+    "Drive",
+    "Calendar",
+    "Sheets",
+    "Workspace",
+    "mcp"
+  ],
+  "extensions": {
+    "com.ibm.bob": {
+      "category": "productivity",
+      "icon": "./Google-Workspace.png"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+id: google-calendar
+name: Google Calendar
+description: |
+  Connect Google Calendar to Bob to view your schedule, manage events, and coordinate meetings.
+oauth:
+  enabled: true
+  clientId: ${bob-secret:GOOGLE_CLIENT_ID}
+  clientSecret: ${bob-secret:GOOGLE_CLIENT_SECRET}
