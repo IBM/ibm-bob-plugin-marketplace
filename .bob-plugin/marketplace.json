@@ -12,6 +12,22 @@
         "name": "Google"
       },
       "source": "./plugins/google-workspace"
+    },
+    {
+      "name": "github.com",
+      "description": "Remote MCP server for GitHub.com.",
+      "author": {
+        "name": "GitHub"
+      },
+      "source": "./plugins/github.com"
+    },
+    {
+      "name": "Monday.com",
+      "description": "Remote MCP server for Monday.com.",
+      "author": {
+        "name": "Monday.com"
+      },
+      "source": "./plugins/monday.com"
     }
   ]
 }

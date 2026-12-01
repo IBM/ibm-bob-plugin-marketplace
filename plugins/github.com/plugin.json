@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "github.com",
+  "version": "1.0.0",
+  "description": "Remote MCP server for github.com.",
+  "author": {
+    "name": "GitHub"
+  },
+  "homepage": "https://github.com",
+  "keywords": [
+    "Git",
+    "GitHub",
+    "github.com",
+    "mcp"
+  ],
+  "extensions": {
+    "com.ibm.bob": {
+      "category": "developer-tools",
+      "icon": "./GitHub_Invertocat_Black.svg"
+    }
+  }
+}

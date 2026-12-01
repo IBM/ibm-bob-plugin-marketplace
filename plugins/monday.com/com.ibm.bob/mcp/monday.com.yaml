@@ -1,0 +1,8 @@
+id: monday.com
+name: Monday.com
+description: |
+  Connect Monday.com remote MCP server to Bob using OAuth.
+oauth:
+  enabled: true
+  clientId: ${bob-secret:MONDAY_CLIENT_ID}
+  clientSecret: ${bob-secret:MONDAY_CLIENT_SECRET}

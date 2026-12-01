@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "Monday.com",
+  "version": "1.0.0",
+  "description": "Provides integration with Monday.com to interact with boards, items, updates, and workflows.",
+  "author": {
+    "name": "Monday.com",
+    "url": "https://monday.com"
+  },
+  "homepage": "https://mcp.monday.com",
+  "keywords": [
+    "monday",
+    "project-management",
+    "work-management",
+    "collaboration",
+    "task-tracking",
+    "agile",
+    "mcp"
+  ],
+  "extensions": {
+    "com.ibm.bob": {
+      "category": "productivity",
+      "icon": "./monday-icon.svg"
+    }
+  }
+}
