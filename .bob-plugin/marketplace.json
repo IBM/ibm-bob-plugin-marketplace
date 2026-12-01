@@ -28,6 +28,14 @@
         "name": "Monday.com"
       },
       "source": "./plugins/monday.com"
+    },
+   {
+      "name": "atlassian",
+      "description": "Remote Rovo MCP server for Atlassian Cloud.",
+      "author": {
+        "name": "Atlassian"
+      },
+      "source": "./plugins/atlassian.com"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "atlassian",
+  "version": "1.0.0",
+  "description": "Connects AI assistants directly to Jira, Confluence, and Compass via the Model Context Protocol.",
+  "author": {
+    "name": "Atlassian",
+    "url": "https://www.atlassian.com"
+  },
+  "homepage": "https://support.atlassian.com/security-and-access-policies/docs/manage-atlassian-rovo-mcp-server/",
+  "keywords": [
+    "atlassian",
+    "jira",
+    "confluence",
+    "compass",
+    "project-management",
+    "knowledge-management",
+    "issue-tracking",
+    "search",
+    "mcp"
+  ],
+  "extensions": {
+    "com.ibm.bob": {
+      "category": "productivity",
+      "icon": "./Rovo-icon.svg"
+    }
+  }
+}

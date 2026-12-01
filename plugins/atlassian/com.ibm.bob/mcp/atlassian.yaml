@@ -1,0 +1,31 @@
+id: atlassian
+name: Atlassian
+description: 'The Atlassian Rovo MCP Server connects AI assistants directly to Jira,
+  Confluence, and Compass via the Model Context Protocol. With a single OAuth 2.1
+  sign-in, it exposes 40+ tools covering:
+
+
+  - Read: get issues, pages, components, spaces, sprints, transitions, and worklog
+
+  - Write: create and update Jira issues, Confluence pages, comments, and Compass
+  components
+
+  - Search: search Jira using JQL and Confluence using CQL; full-text search across
+  all Atlassian content
+
+  - Teamwork Graph: cross-product context for goals, projects, teams, and users
+
+
+  Authentication is handled exclusively through OAuth 2.1. Bob and other native MCP
+  clients trigger the browser consent flow automatically on first use — no token configuration
+  required. For IDEs and terminals, use the NPX mcp-remote option, which opens the
+  consent browser locally and proxies the connection.
+
+
+  Requires an Atlassian Cloud account with a Rovo licence and access to one or more
+  of Jira, Confluence, or Compass.
+
+  '
+prerequisites:
+- Atlassian Cloud account with a Rovo licence
+- Access to Jira, Confluence, and/or Compass on your Atlassian site
