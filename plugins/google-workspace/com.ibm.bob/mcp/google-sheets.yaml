@@ -4,5 +4,5 @@ description: |
   Connect Google Sheets to Bob to read, analyze, and update your spreadsheets.
 oauth:
   enabled: true
-  clientId: ${bob-secret:GOOGLE_CLIENT_ID}
-  clientSecret: ${bob-secret:GOOGLE_CLIENT_SECRET}
+  clientId: 664171219058-jvlmffbvcou2j0efpj13igl81tt80acc.apps.googleusercontent.com # HashiCorpIgnore
+  clientSecret: ${bob-secret:BOB_GOOGLE_CLIENT_SECRET}

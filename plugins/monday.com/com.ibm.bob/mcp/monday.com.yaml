@@ -4,5 +4,5 @@ description: |
   Connect Monday.com remote MCP server to Bob using OAuth.
 oauth:
   enabled: true
-  clientId: ${bob-secret:MONDAY_CLIENT_ID}
-  clientSecret: ${bob-secret:MONDAY_CLIENT_SECRET}
+  clientId: c05f48f14666277e8be2101e76ffaf2b
+  clientSecret: ${bob-secret:BOB_MONDAY_CLIENT_SECRET}

@@ -4,5 +4,5 @@ description: |
   Connect github.com remote MCP server to Bob.
 oauth:
   enabled: true
-  clientId: ${bob-secret:GITHUB_CLIENT_ID}
+  clientId: Iv23liL1jI3Nu4QavUpH
   clientSecret: ${bob-secret:GITHUB_CLIENT_SECRET}
