@@ -36,6 +36,14 @@
         "name": "Atlassian"
       },
       "source": "./plugins/atlassian"
+    },
+    {
+      "name": "figma",
+      "description": "Remote MCP server for Figma.com.",
+      "author": {
+        "name": "Figma"
+      },
+      "source": "./plugins/figma"
     }
   ]
 }

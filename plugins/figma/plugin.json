@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "figma",
+  "version": "1.0.0",
+  "description": "Connects Figma designs directly to code for automated component and design implementation.",
+  "author": {
+    "name": "Figma",
+    "url": "https://figma.com"
+  },
+  "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server",
+  "keywords": [
+    "figma",
+    "design-system",
+    "design-to-code",
+    "documentation",
+    "mcp"
+  ],
+  "extensions": {
+    "com.ibm.bob": {
+      "category": "creativity",
+      "icon": "./Figma-icon.svg"
+    }
+  }
+}
