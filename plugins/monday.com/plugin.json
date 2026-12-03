@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "Monday.com",
+  "name": "monday.com",
   "version": "1.0.0",
   "description": "Provides integration with Monday.com to interact with boards, items, updates, and workflows.",
   "author": {

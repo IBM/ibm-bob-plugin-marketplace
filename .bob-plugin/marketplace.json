@@ -22,7 +22,7 @@
       "source": "./plugins/github.com"
     },
     {
-      "name": "Monday.com",
+      "name": "monday.com",
       "description": "Remote MCP server for Monday.com.",
       "author": {
         "name": "Monday.com"
@@ -35,7 +35,7 @@
       "author": {
         "name": "Atlassian"
       },
-      "source": "./plugins/atlassian.com"
+      "source": "./plugins/atlassian"
     }
   ]
 }
