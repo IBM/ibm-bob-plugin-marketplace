@@ -5,4 +5,4 @@ description: |
 oauth:
   enabled: true
   clientId: Iv23liL1jI3Nu4QavUpH
-  clientSecret: ${bob-secret:GITHUB_CLIENT_SECRET}
+  clientSecret: ${bob-secret:BOB_GITHUB_CLIENT_SECRET}
